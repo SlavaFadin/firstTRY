@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="fda204485eaa43cfaf6f9dfcaed48b95" Name="Diagram1" ZoomLevel="47">
+        <EntityTypeShape EntityType="firstTryDEMOModel.CategoryTovar" Width="1.5" PointX="3" PointY="11.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="firstTryDEMOModel.DataOrders" Width="1.5" PointX="7.5" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="firstTryDEMOModel.Orders" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="firstTryDEMOModel.PickUpOrder" Width="1.5" PointX="3" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="firstTryDEMOModel.StatusOrder" Width="1.5" PointX="3" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="firstTryDEMOModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="firstTryDEMOModel.Tovar" Width="1.5" PointX="5.25" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="firstTryDEMOModel.TypeUsers" Width="1.5" PointX="0.75" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="firstTryDEMOModel.Users" Width="1.5" PointX="3" PointY="1.375" IsExpanded="true" />
+        <AssociationConnector Association="firstTryDEMOModel.FK_Tovar_CategoryTovar" ManuallyRouted="false" />
+        <AssociationConnector Association="firstTryDEMOModel.FK_DataOrders_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="firstTryDEMOModel.FK_DataOrders_Tovar" ManuallyRouted="false" />
+        <AssociationConnector Association="firstTryDEMOModel.FK_Orders_PickUpOrder" ManuallyRouted="false" />
+        <AssociationConnector Association="firstTryDEMOModel.FK_Orders_StatusOrder" ManuallyRouted="false" />
+        <AssociationConnector Association="firstTryDEMOModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="firstTryDEMOModel.FK_Users_TypeUsers" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
